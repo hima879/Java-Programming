@@ -45,3 +45,14 @@
 - One `public` class per file → file name = public class name
 
 ## Traversal outputs (tree 1-7)
+```text
+    1
+   / \
+  2   3
+ / \ / \
+4  5 6  7
+```
+- Preorder : 1 2 4 5 3 6 7
+- Inorder  : 4 2 5 1 6 3 7
+- Postorder: 4 5 2 6 7 3 1
+- BFS      : 1 2 3 4 5 6 7
